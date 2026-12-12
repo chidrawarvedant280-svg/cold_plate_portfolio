@@ -24,7 +24,7 @@ The project bridges **3D Parametric CAD (Onshape)**, **1D Analytical Thermal Res
 <!-- Replace with your exported Onshape screenshots -->
 | Exposed 14-Fin Array | Cross-Section Cutaway | Closed Assembly & Mass Properties |
 | :---: | :---: | :---: |
-| ![Exposed Fins](images/cad_fins.png) | ![Section View](images/cad_section.png) | ![Mass Properties](images/cad_mass.png) |
+| ![Exposed Fins](images/coldplate_transparent.jpeg) | ![Section View](images/cad_section.png) | ![Mass Properties](images/cad_mass.png) |
 
 ---
 
