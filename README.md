@@ -24,7 +24,7 @@ The project bridges **3D Parametric CAD (Onshape)**, **1D Analytical Thermal Res
 <!-- Replace with your exported Onshape screenshots -->
 | Exposed 14-Fin Array | Cross-Section Cutaway | Closed Assembly & Mass Properties |
 | :---: | :---: | :---: |
-| ![Exposed Fins](images/coldplate_transparent.jpeg) | ![Section View](images/cad_section.png) | ![Mass Properties](images/cad_mass.png) |
+| ![Exposed Fins](images/coldplate_transparent.jpeg) | ![Section View](images/section_view.jpeg) | ![Mass Properties](images/properties.jpeg) |
 
 ---
 
@@ -43,7 +43,7 @@ $$T_{\text{chip}} = T_{\text{in}} + Q_{\text{load}} \left( R_{\text{cond}} + R_{
   * Sweeping flow from `0.1` to `2.5 L/min` reveals a sharp thermal knee between `0.1` and `0.5 L/min`, with diminishing returns above `1.0 L/min` where solid conduction and convection resistances dominate.
   * **Selected Operating Point:** **`0.5 L/min` (`0.0089 kg/s`)**, yielding an analytical steady-state $T_{\text{chip}} \approx \mathbf{36.7\ ^\circ\text{C}}$ (`>38 °C` safety margin) while keeping pump power low.
 
-![MATLAB Design Curve](images/cold_plate_design_curve.png)
+![MATLAB Design Curve](images/Tchip_vs_flow rate.jpeg)
 
 ---
 
