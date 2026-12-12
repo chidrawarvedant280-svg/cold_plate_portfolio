@@ -43,7 +43,7 @@ $$T_{\text{chip}} = T_{\text{in}} + Q_{\text{load}} \left( R_{\text{cond}} + R_{
   * Sweeping flow from `0.1` to `2.5 L/min` reveals a sharp thermal knee between `0.1` and `0.5 L/min`, with diminishing returns above `1.0 L/min` where solid conduction and convection resistances dominate.
   * **Selected Operating Point:** **`0.5 L/min` (`0.0089 kg/s`)**, yielding an analytical steady-state $T_{\text{chip}} \approx \mathbf{36.7\ ^\circ\text{C}}$ (`>38 °C` safety margin) while keeping pump power low.
 
-![MATLAB Design Curve](images/Tchip_vs_flow_rate.png)
+![MATLAB Design Curve](images/tchipflowrate(1).png)
 
 ---
 
